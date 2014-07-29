@@ -15,13 +15,13 @@ Welcome to the IBiS Bootcamp Wiki. This wiki features resources for conducting b
 
 ### Languages
 
-#### Bash
-__Bash__, or "Bourne Again Shell' can be used to for [shell scripting](http://en.wikipedia.org/wiki/Shell_script). Shell Scripting tends to be very fast and efficient and can be used can be used for general purpose data-wrangling.
+#### [[Bash]]
+__[[Bash]]__, or "Bourne Again Shell' can be used to for [shell scripting](http://en.wikipedia.org/wiki/Shell_script). Shell Scripting tends to be very fast and efficient and can be used can be used for general purpose data-wrangling.
 
-#### R
+#### [[R]]
 
-__R__ is the most commonly used statistical language in use.
+__[[R]]__ is the most commonly used statistical language in use.
 
-#### Python
+#### [[Python]]
 
-__Python__ is a general purpose scripting language that can do almost anything.
+__[[Python]]__ is a general purpose scripting language that can do almost anything.
