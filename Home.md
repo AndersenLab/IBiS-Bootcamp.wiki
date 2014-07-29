@@ -1,19 +1,19 @@
 Welcome to the IBiS Bootcamp Wiki. This wiki features resources for conducting biological research.
 
-### Getting Started
+## Getting Started
 
-#### Software 
+### Software 
 
 * [Homebrew](http://www.brew.sh) - Homebrew is a package manager for Mac that allows you to install biological software.
 * [Rstudio](http://www.rstudio.com/) - a fantastic IDE for [R](http://www.r-project.org/).
 
-#### Making Research Reproducible
+### Making Research Reproducible
 
 *
 *
 *
 
-#### Languages to Learn
+### Languages to Consider Learning
 
-##### Bash
+#### Bash
 __Bash__, or "Bourne Again Shell' can be used to for [shell scripting](http://en.wikipedia.org/wiki/Shell_script). Shell Scripting tends to be very fast and efficient and can be used can be used for general purpose data-wrangling.
