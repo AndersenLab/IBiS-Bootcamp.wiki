@@ -13,6 +13,7 @@ Welcome to the IBiS Bootcamp Wiki. This wiki features resources for conducting b
 *
 *
 
-#### Languages to know/learn
+#### Languages to Learn
 
-* __Bash__ - Bash, or "Bourne Again Shell' can be used to for [shell scripting](http://en.wikipedia.org/wiki/Shell_script). Shell Scripting tends to be very fast and efficient and can be used can be used for general purpose data-wrangling.
+##### Bash
+__Bash__, or "Bourne Again Shell' can be used to for [shell scripting](http://en.wikipedia.org/wiki/Shell_script). Shell Scripting tends to be very fast and efficient and can be used can be used for general purpose data-wrangling.
