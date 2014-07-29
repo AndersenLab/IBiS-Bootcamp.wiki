@@ -20,4 +20,8 @@ __Bash__, or "Bourne Again Shell' can be used to for [shell scripting](http://en
 
 #### R
 
-__R__ is the most commonly used statistical language in use. 
+__R__ is the most commonly used statistical language in use.
+
+#### Python
+
+__Python__ is a general purpose scripting language that can do almost anything.
