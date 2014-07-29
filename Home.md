@@ -15,6 +15,8 @@ Welcome to the IBiS Bootcamp Wiki. This wiki features resources for conducting b
 
 ### Languages
 
+Many computational computing tasks can be accomplished using bash, R, and python.
+
 #### [[Bash]]
 __[[Bash]]__, or "Bourne Again Shell' can be used to for [shell scripting](http://en.wikipedia.org/wiki/Shell_script). Shell Scripting tends to be very fast and efficient and can be used can be used for general purpose data-wrangling.
 
