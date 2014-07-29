@@ -4,7 +4,6 @@ Install them all by copying and pasting the following into an R terminal.
 
 `install.packages("dplyr", "stringr")`
 
-### Awesome-R
+### [https://github.com/qinwf/awesome-R](Awesome-R)
 
-The following repo 
-[https://github.com/qinwf/awesome-R
+__[https://github.com/qinwf/awesome-R](Awesome-R)__ is collection of awesome R libraries categorized by function.
