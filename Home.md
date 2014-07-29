@@ -5,3 +5,13 @@ Welcome to the IBiS Bootcamp Wiki. This wiki features resources for conducting b
 #### Software 
 
 * [Homebrew](http://www.brew.sh) - Homebrew is a package manager for Mac that allows you to install biological software.
+
+#### Making Research Reproducible
+
+*
+*
+*
+
+#### Languages to know/learn
+
+* __Bash__ - Bash, or "Bourne Again Shell' can be used to for [shell scripting](http://en.wikipedia.org/wiki/Shell_script). Shell Scripting tends to be very fast and efficient and can be used can be used for general purpose data-wrangling.
