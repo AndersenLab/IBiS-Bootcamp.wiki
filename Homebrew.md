@@ -7,15 +7,15 @@ Homebrew is a package manager for mac that makes installation of many command li
 1. Open a terminal window. Press `command + space` and type in "terminal" if you want a quick way to get to it.
 2. Homebrew can be installed by typing the following command into a terminal window:
 
-    ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"
+`ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"`
 
 3. Finally, you need to 'tap' `homebrew/science/` which is a collection of science-related software. Type:
 
-    brew tap homebrew/science
+`brew tap homebrew/science`
 
 4. Verify that things worked by installing __bwa__!
 
-    brew install bwa
+`brew install bwa`
 
 ## Using homebrew
 
