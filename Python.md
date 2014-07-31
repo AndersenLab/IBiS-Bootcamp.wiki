@@ -2,9 +2,9 @@ Python is a general purpose scripting language with a large variety of extensibl
 
 #### How do I learn Python?
 
-There are a number of great websites out there for learning python. Some of them are interactive, and attempt to challenge you while other sites or books simply present the material. The bottom line is that you stick with a resource until you get a grasp of things. Eventually, you'll have enough material under your belt that you can address some __challenge__ or need, or perhaps you just want to create something cool.
+There are a number of great websites out there for learning python. Some of them are interactive, and attempt to challenge you while other sites simply present the material. The bottom line is that you stick with a resource until you get a basic grasp of things. Eventually, you'll have enough material under your belt that you can address some __challenge__ by writing a python script. 
 
-This might be something simple, like a tool for retrieving data from a database, or parsing data from a scientific instrument. 
+This could be a way of automating a task in your lab (e.g. combining multiple data files and generating a report), or retrieving data from a database, or parsing data from a scientific instrument so that it can be plotted.
 
 ##### Resources
 
