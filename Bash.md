@@ -14,9 +14,10 @@ One-liners are single line programs. Bash/Unix allows you to use pipes ("|") whi
 
 #### Useful Commands
 
+##### ls
+##### cd
 ##### tr 
 ##### cut
-##### ls
 ##### wc
 ##### sort
 ##### uniq 
