@@ -16,7 +16,7 @@ One-liners are single line programs. Bash/Unix allows you to use pipes ("|") whi
 
 #### Datamash
 
-Datamash is a command line based program that is great for producing statistics from very large files. [More Here](http://www.gnu.org/software/datamash/).
+Datamash is a command line based program that allows you to produce statistics and work with data quickly from the command line. [More Here](http://www.gnu.org/software/datamash/).
 
 __Install__
 
