@@ -6,12 +6,6 @@ The following site serves as a good introduction to bash.
 
 * [Bash Introduction](http://mywiki.wooledge.org/BashGuide)
 
-#### One-Liners
-
-One-liners are single line programs. Bash/Unix allows you to use pipes ("|") which serve to bridge the output from one program into input in the next. This allows one to chain commands together and accomplish relatively complex tasks in a single line. Stephen Turner has put together a great set of bioinformatics-related one liners.
-
-* [Bioinformatics One-Liners](https://github.com/stephenturner/oneliners)
-
 #### Useful Commands
 
 ##### ls
@@ -26,6 +20,13 @@ One-liners are single line programs. Bash/Unix allows you to use pipes ("|") whi
 ##### sed
 ##### awk
 
+#### Pipes
+
+#### One-Liners
+
+One-liners are single line programs. Bash/Unix allows you to use pipes ("|") which serve to bridge the output from one program into input in the next. This allows one to chain commands together and accomplish relatively complex tasks in a single line. Stephen Turner has put together a great set of bioinformatics-related one liners.
+
+* [Bioinformatics One-Liners](https://github.com/stephenturner/oneliners)
 ## Command Line Utilities (CLI)
 
 #### Datamash
