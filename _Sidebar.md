@@ -1,3 +1,5 @@
+## [[Home]]
+
 __Languages__
 
 * [[Bash]]
