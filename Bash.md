@@ -54,20 +54,20 @@ __Example Usage__
 
 The example below demonstrates the ability of parallel to speed things up. The function `my_function()` is executed with the following arguments: `(1,a) (2,a) (3,a) (1,b) (2,b) (3,b)`, in both a parallel and non-parallel fashion. The `time()` function will output the amount of time taken to finish for both cases. The parallel function should finish first.
 
-    ```shell
-    my_function() {
-    echo "Args: $1 $2 - Executing my_function"
-    sleep 2
-    }
-    export -f my_function
-    
-    # Run in Parallel
-    time(parallel my_function ::: 1 2 3 ::: a b)
+```shell
+my_function() {
+echo "Args: $1 $2 - Executing my_function"
+sleep 2
+}
+export -f my_function
 
-    # Run in a for loop [Not parallel]
-    time(for arg1 in 1 2 3; do
-        for arg2 in a b; do
-            my_function $arg1 $arg2
-        done;
-    done;)
+# Run in Parallel
+time(parallel my_function ::: 1 2 3 ::: a b)
+
+# Run in a for loop [Not parallel]
+time(for arg1 in 1 2 3; do
+    for arg2 in a b; do
+        my_function $arg1 $arg2
+    done;
+done;)
 ```
