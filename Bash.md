@@ -38,10 +38,11 @@ __Install (mac w/ homebrew)__
 
 __Example Usage__
 
-    # sum the values in the first column
-    seq 10 | datamash sum 1
-    55
-
+```bash
+# sum the values in the first column
+seq 10 | datamash sum 1
+55
+```
 #### Parallel
 
 Easily run commands in parallel.
