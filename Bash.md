@@ -16,6 +16,14 @@ One-liners are single line programs. Bash/Unix allows you to use pipes ("|") whi
 
 #### Datamash
 
-Datamash is a command line based program that is great for producing statistics from very large files. 
+Datamash is a command line based program that is great for producing statistics from very large files. [More Here](http://www.gnu.org/software/datamash/).
+
+__Install__
 
 `brew update && brew install datamash`
+
+__Example Usage__
+
+```sum the values in the first column
+seq 10 | datamash sum 1
+55```
