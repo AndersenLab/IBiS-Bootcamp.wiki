@@ -1,7 +1,7 @@
-# Getting Started
+#### What is Bash?
 
 
-#### How do I learn Python?
+#### How do I learn Bash?
 
 Bash is a somewhat challenging language. However, while it can take time to learn some of its intricacies, it is extremely fast. Fortunately, most tasks you can use python for, but if you need speed bash will suit you well.
 
