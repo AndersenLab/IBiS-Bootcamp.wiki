@@ -1,4 +1,6 @@
-#### How do I learn Python?
+#### What is R?
+
+#### How do I learn R?
 
 #### Must have R Packages
 
