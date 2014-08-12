@@ -12,6 +12,17 @@ One-liners are single line programs. Bash/Unix allows you to use pipes ("|") whi
 
 * [Bioinformatics One-Liners](https://github.com/stephenturner/oneliners)
 
+#### Useful Commands
+
+##### tr 
+##### cut
+##### ls
+##### wc
+##### sort
+##### uniq 
+##### sed
+##### awk
+
 ## Command Line Utilities (CLI)
 
 #### Datamash
