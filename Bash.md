@@ -13,6 +13,9 @@ The following site serves as a good introduction to bash.
 
 ##### ls
 ##### cd
+##### man
+##### cat
+##### head / tail
 ##### echo
 ##### paste
 ##### tr 
@@ -24,6 +27,8 @@ The following site serves as a good introduction to bash.
 ##### awk
 
 #### Pipes
+
+#### Loops
 
 #### .bash_profile
 
