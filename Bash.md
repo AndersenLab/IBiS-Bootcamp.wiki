@@ -32,7 +32,7 @@ One-liners are single line programs. Bash/Unix allows you to use pipes ("|") whi
 
 Datamash is a command line based program that allows you to produce statistics and work with data quickly from the command line. [More Here](http://www.gnu.org/software/datamash/).
 
-__Install__
+__Install (mac w/ homebrew)__
 
 `brew update && brew install datamash`
 
@@ -41,3 +41,35 @@ __Example Usage__
     # sum the values in the first column
     seq 10 | datamash sum 1
     55
+
+#### Parallel
+
+Run commands in parallel
+
+Easily run commands in parallel.
+
+__Install (mac w/ homebrew)__
+
+`brew update && brew install parallel`
+
+__Example Usage__
+
+The example below demonstrates the ability of parallel to speed things up. The function `my_function()` is executed with the following arguments: `(1,a) (2,a) (3,a) (1,b) (2,b) (3,b)`, in both a parallel and non-parallel fashion. The `time()` function will output the amount of time taken to finish for both cases. The parallel function should finish first.
+
+    
+    my_function() {
+    echo "Args: $1 $2 - Executing my_function"
+    sleep 2
+    }
+    export -f my_function
+    
+    # Run in Parallel
+    time(parallel my_function ::: 1 2 3 ::: a b)
+
+    # Run in a for loop [Not parallel]
+    time(for arg1 in 1 2 3; do
+        for arg2 in a b; do
+            my_function $arg1 $arg2
+        done;
+    done;)
+
