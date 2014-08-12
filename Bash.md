@@ -24,6 +24,6 @@ __Install__
 
 __Example Usage__
 
-    sum the values in the first column
+    # sum the values in the first column
     seq 10 | datamash sum 1
     55
