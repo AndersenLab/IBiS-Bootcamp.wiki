@@ -12,7 +12,7 @@ One-liners are single line programs. Bash/Unix allows you to use pipes ("|") whi
 
 * [Bioinformatics One-Liners](https://github.com/stephenturner/oneliners)
 
-## Data-wrangling Command Line Utilities (CLI)
+## Command Line Utilities (CLI)
 
 #### Datamash
 
