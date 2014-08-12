@@ -54,7 +54,7 @@ __Example Usage__
 
 The example below demonstrates the ability of parallel to speed things up. The function `my_function()` is executed with the following arguments: `(1,a) (2,a) (3,a) (1,b) (2,b) (3,b)`, in both a parallel and non-parallel fashion. The `time()` function will output the amount of time taken to finish for both cases. The parallel function should finish first.
 
-```shell
+```bash
 my_function() {
 echo "Args: $1 $2 - Executing my_function"
 sleep 2
