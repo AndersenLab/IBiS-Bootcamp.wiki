@@ -16,7 +16,7 @@ The following site serves as a good introduction to bash.
 Use `ls` to list files and folders in your current directory.
 
 ```shell
->Music/ls
+$ ~/Music/> ls
 GarageBand/ Spotify/    iPod/       iTunes/
 ```
 
