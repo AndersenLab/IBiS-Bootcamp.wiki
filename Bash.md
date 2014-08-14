@@ -11,6 +11,17 @@ The following site serves as a good introduction to bash.
 
 #### Useful Commands
 
+##### man
+
+Use `man` to bring up the manual page for a given command.
+
+```shell
+man ls
+```
+
+* "man pages" can be browsed by using the __up__ and __down__ arrows. 
+* Find key words within man pages by pressing __/__, typing a phrase, and hitting enter. Cycle through the search term by pressing __n__.
+
 ##### ls
 
 Use `ls` to list files and folders in your current directory.
@@ -21,7 +32,6 @@ GarageBand/ Spotify/    iPod/       iTunes/
 ```
 
 ##### cd
-##### man
 ##### cat
 ##### head / tail
 ##### echo
