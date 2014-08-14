@@ -12,6 +12,14 @@ The following site serves as a good introduction to bash.
 #### Useful Commands
 
 ##### ls
+
+Use `ls` to list files and folders in your current directory.
+
+```shell
+>Music/ls
+GarageBand/ Spotify/    iPod/       iTunes/
+```
+
 ##### cd
 ##### man
 ##### cat
