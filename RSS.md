@@ -12,4 +12,4 @@ _The image above is Reeder, a mac app for RSS_
 
 ## Great RSS Feeds
 
-[[Getting Genetics Done|http://www.gettinggeneticsdone.com]]
+* [[Getting Genetics Done|http://www.gettinggeneticsdone.com]]
