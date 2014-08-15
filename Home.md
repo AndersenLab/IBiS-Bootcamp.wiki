@@ -9,8 +9,8 @@ Welcome to the IBiS Bootcamp Wiki. This wiki features resources for conducting b
 
 ### Making Research Reproducible
 
-*
-*
+* [[Creating a Directory Structure|Organizing files for data analysis]]
+* [[Markdown]] - What is Markdown?
 *
 
 ### Languages
