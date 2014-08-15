@@ -8,4 +8,4 @@ Unlike wet-lab experiments, the dry-lab component of an experiment can be reprod
 ### Further Reading
 
 * [[Ten Simple Rules for Reproducible Computational Research|http://www.ploscompbiol.org/article/info%3Adoi%2F10.1371%2Fjournal.pcbi.1003285]]
-* [[http://www.plosmedicine.org/article/info:doi/10.1371/journal.pmed.0020124|http://www.plosmedicine.org/article/info:doi/10.1371/journal.pmed.0020124]]
+* [[Why Most Published Research Findings Are False|http://www.plosmedicine.org/article/info:doi/10.1371/journal.pmed.0020124]]
