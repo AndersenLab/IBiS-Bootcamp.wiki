@@ -23,7 +23,7 @@ Many computational computing tasks can be accomplished using bash, R, and python
 
 ### Keeping up
 
-How should one go about keeping up with the latest developments in computational biology and biology in general? In the past - you'd just look at scientific journals. You still should! But there are other ways too.
+How should one go about keeping up with the latest developments in computational biology and biology in general? In the past - you'd just look at scientific journals. You still should! But there are other ways too:
 
 * [[RSS]] - Real Simple Syndication
 * [[Twitter]] - Follow Scientists, Journals, and more.
