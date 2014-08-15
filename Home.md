@@ -5,7 +5,7 @@ Welcome to the IBiS Bootcamp Wiki. This wiki features resources for conducting b
 ### Software 
 
 * [[Homebrew]] - Homebrew is a package manager for Mac that allows you to install biological software. 
-* [Rstudio](http://www.rstudio.com/) - a fantastic IDE for [R](http://www.r-project.org/).
+* [[Rstudio]](http://www.rstudio.com/) - a fantastic IDE for [R](http://www.r-project.org/).
 
 ### Making Research Reproducible
 
@@ -20,3 +20,11 @@ Many computational computing tasks can be accomplished using bash, R, and python
 * __[[Bash]]__, or "Bourne Again Shell' can be used for [shell scripting](http://en.wikipedia.org/wiki/Shell_script). Shell Scripting tends to be very fast and efficient and can be used for general purpose data-wrangling.
 * __[[R]]__ is the most commonly used statistical language in use.
 * __[[Python]]__ is a general purpose scripting language that can do almost anything.
+
+### Keeping up
+
+How should one go about keeping up with the latest developments in computational biology and biology in general? In the past - you'd just look at scientific journals. You still should! But there are other ways too.
+
+* [[RSS]] - Real Simple Syndication
+* [[Twitter]] - Follow Scientists, Journals, and more.
+* [[Explore Github]] - Github is a great place to find new tools for use in your research.
