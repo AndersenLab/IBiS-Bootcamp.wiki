@@ -1,6 +1,6 @@
-_Real Simple Syndication_ or _Rich Site Summary_ (RSS) is a way of subscribing to a blog, news site, or scientific journal. You use an __RSS aggregator__, which is an application that checks all the sites you are subscribed to for new content, and downloads anything new. RSS aggregators such as [[Feedly|http://feedly.com/]] have web-based interfaces, but can also be used with desktop or smartphone apps.
+_Real Simple Syndication_ or _Rich Site Summary_ (RSS) is a way of subscribing to a blog, news site, or scientific journal. You use an __RSS aggregator__, which is an application that checks all the sites you are subscribed to for new content, and aggregates them into a single program or website for viewing. 
 
-The advantage of RSS over visiting a journal website or blog is that you shouldn't ever miss anything. It's easy to sift through all the newly published articles and only read what you like. 
+The advantage of RSS over visiting a journal website or blog is that you shouldn't ever miss anything, and you can read through content from dozens of sites much faster than visiting each one individually. 
 
 ## Great RSS Feeds
 
