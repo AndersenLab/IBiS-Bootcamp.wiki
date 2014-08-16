@@ -1,4 +1,4 @@
-Welcome to the IBiS Bootcamp Wiki. This wiki features resources for conducting biological research.
+Welcome to the IBiS Bootcamp Wiki. This wiki features resources for conducting computational biological research.
 
 ## Getting Started
 
