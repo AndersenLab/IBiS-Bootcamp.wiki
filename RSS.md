@@ -5,6 +5,7 @@ The advantage of RSS over visiting a journal website or blog is that you shouldn
 ## Great RSS Feeds
 
 * [[Getting Genetics Done|http://www.gettinggeneticsdone.com]]
+
 ## RSS Aggregators
 
 * [[Feedly|http://feedly.com/]] - Web based RSS aggregator. Can be used with __Reeder__, and a variety of other apps.
