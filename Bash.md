@@ -39,7 +39,8 @@ Change directories.
 cd # by itself, cd takes you to your home directory.
 cd .. # Move up one directory
 cd experiments/ # Move down into a folder named 'experiments'
-``
+```
+
 ##### echo
 
 Use echo to print text or variables.
