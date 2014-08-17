@@ -32,9 +32,34 @@ GarageBand/ Spotify/    iPod/       iTunes/
 ```
 
 ##### cd
-##### cat
-##### head / tail
+
+Change directories.
+
+```shell
+cd # by itself, cd takes you to your home directory.
+cd .. # Move up one directory
+cd experiments/ # Move down into a folder named 'experiments'
+``
 ##### echo
+
+Use echo to print text or variables.
+
+```shell
+echo "Hello World!"
+my_var=1
+echo $my_var
+```
+
+##### cat
+
+`cat` is short for `concatenate`. Use `cat` to join to files together, or more generally to start printing a file to output. `cat` is extremely useful for initiating a piped command.
+
+```shell
+cat file1.txt # Outputs text contained in file1
+cat file1.txt file2.txt # Joins file1 and file2
+```
+
+##### head / tail
 ##### paste
 ##### tr 
 ##### cut
@@ -43,6 +68,9 @@ GarageBand/ Spotify/    iPod/       iTunes/
 ##### uniq 
 ##### sed
 ##### awk
+
+
+#### Variables
 
 #### Pipes
 
