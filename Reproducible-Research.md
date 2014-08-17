@@ -2,7 +2,7 @@ From Wikipedia:
 
 > Reproducibility is the ability of an entire experiment or study to be reproduced, either by the researcher or by someone else working independently. 
 
-Unlike wet-lab experiments, the dry-lab component of an experiment can be reproduced in its entirety from raw-experimental data from a scientific instrument (e.g. DNA sequencer) to publication quality figures. Reproducibility is not a new concept, but with the use of bioinformatics and large amounts of data, the ability to reproduce the computational portion of an experiment is increasingly being required. For example, 
+Unlike wet-lab experiments, the dry-lab component of an experiment can be reproduced in its entirety starting from raw-experimental data through production of publication quality figures and tables. Reproducibility is not a new concept, but with the use of bioinformatics and large amounts of data, the ability to reproduce the computational portion of an experiment is increasingly being required. 
 
 
 ### Further Reading
