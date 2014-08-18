@@ -1,5 +1,19 @@
-Developing a standard directory structure for computational projects is good practice.
+Developing a standard directory structure for computational projects is good practice. A few things you may consider incorporating:
 
+
+* __Readme__ - In the root directory and sub-directories describing the project, files, and analysis.
+* __Raw Data Directory__ - A raw data directory should be used for storing data as you initially receive it (e.g. raw sequence data).
+* __Processed Data__ - A data directory of processed data to be used for analysis and plotting. Scripts will process Raw data to processed data.
+* __Scripts__ - A folder containing any and all scripts you will be using.
+
+### Example Directory Structure
+
+* Readme.md
+* Data/
+    * Raw/
+    * Processed/
+* Scripts/
+* Results/
 
 ### Further Resources
 
