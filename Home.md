@@ -27,4 +27,4 @@ How should one go about keeping up with the latest developments in computational
 
 * [[RSS]] - Real Simple Syndication
 * [[Twitter]] - Follow Scientists, Journals, and more.
-* [[Explore Github]] - Github is a great place to find new tools for use in your research.
+* [[Explore Github|https://github.com/explore]] - Github is a great place to find new tools for use in your research.
