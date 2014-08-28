@@ -78,7 +78,7 @@ Use `paste` to merge corresponding or subsequent lines of files. Paste is kind o
 paste file1_genes.txt file1_expression.txt > gene_expression.txt
 ```
 
-__Important!__ The lines must correspond in both files.
+_Important!_ The lines must correspond in both files.
 
 ##### tr 
 ##### cut
