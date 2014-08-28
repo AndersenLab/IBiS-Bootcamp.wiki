@@ -61,7 +61,25 @@ cat file1.txt file2.txt # Joins file1 and file2
 ```
 
 ##### head / tail
+
+Use `head` or `tail` to view the beginning or end of a file.
+
+```shell
+head file1.txt # Displays the first few lines of a file.
+tail file1.txt # Displays the last few lines of a file.
+head -n 50 file1.txt # Displays the first 50 lines of a file.
+```
+
 ##### paste
+
+Use `paste` to merge corresponding or subsequent lines of files. Paste is kind of like the opposite of `cat`, it merges columns rather than rows. So if you have two files with corresponding lines, you can merge them using `paste`.
+
+```shell
+paste file1_genes.txt file1_expression.txt > gene_expression.txt
+```
+
+__Important!__ The lines must correspond in both files.
+
 ##### tr 
 ##### cut
 ##### wc
