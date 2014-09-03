@@ -6,6 +6,7 @@ Welcome to the IBiS Bootcamp Wiki. This wiki features resources for conducting c
 
 * [[Homebrew]] - Homebrew is a package manager for Mac that allows you to install biological software. 
 * [[Rstudio|http://www.rstudio.com/]] - a fantastic IDE for [R](http://www.r-project.org/).
+* [Awesome-Bioinformatics](https://github.com/danielecook/Awesome-Bioinformatics) - In an effort to organize useful bioinformatics packages, this repo aims to organize well built and easy to use computational biology software. Feel free to contribute!
 
 ### Making Research Reproducible
 
