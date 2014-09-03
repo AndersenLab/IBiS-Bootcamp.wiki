@@ -12,6 +12,7 @@ Welcome to the IBiS Bootcamp Wiki. This wiki features resources for conducting c
 * [[What is Reproducible Research?|Reproducible Research]]
 * [[Creating a Directory Structure|Organizing files for data analysis]]
 * [[Markdown|https://help.github.com/articles/markdown-basics]] - What is Markdown?
+    * [[Tools for Markdown]] - Viewing and Editing.
 
 ### Languages
 
