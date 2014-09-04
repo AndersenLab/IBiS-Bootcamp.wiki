@@ -11,3 +11,7 @@ Finder Toolbar app to open the current directory in the Terminal.
 3. Move this icon to your applications folder.
 4. Finally, hold option + command and drag the icon from your applications folder to the finder toolbar.
 
+### [Mou](http://mouapp.com/) - [Download](http://mouapp.com/download/Mou.zip)
+
+__Mou__ is a markdown editor for mac.
+
