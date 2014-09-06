@@ -1,0 +1,1 @@
+Your bash profile is a file that is run every time you open a new terminal window. It can be used to store specialized settings, shortcuts, functions for common tasks, and more.
