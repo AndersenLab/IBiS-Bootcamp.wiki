@@ -25,11 +25,9 @@ Finder Toolbar app to open the current directory in the Terminal.
 
 ### Homebrew
 
-### [Mou](http://mouapp.com/) - [Download](http://mouapp.com/download/Mou.zip)
+### Tools for Markdown
 
-__Mou__ is a markdown editor for mac.
-
-### qlMarkdown
+Also see [[Tools for Markdown]].
 
 ### R & RStudio
 
