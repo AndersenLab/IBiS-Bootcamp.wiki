@@ -20,8 +20,9 @@ brew install wget
 # Homebrew Cask
 brew install caskroom/cask/brew-cask
 
-# Atom
+# Atom, Mou
 brew cask install atom --appdir=/Applications
+brew cask install mou --appdir=/Applications
 
 # ql markdown
 brew cask install qlmarkdown
