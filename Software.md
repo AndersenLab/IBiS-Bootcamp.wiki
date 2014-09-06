@@ -2,7 +2,11 @@
 
 Atom is a text editor developed by github. It includes a built in markdown editor and previewer, and a large variety of extensions are available. 
 
-Additionally, ATOM can be invoked from the terminal, making it easy to open and edit text files such as your [[Bash Profile]]. Typing `atom .bash_profile` will open your bash profile for editing when invoked in your home directory.
+Additionally, ATOM can be invoked from the terminal by enabling shell extensions, making it easy to open and edit text files such as your [[Bash Profile]]. Typing `atom .bash_profile` will open your bash profile for editing when invoked in your home directory.
+
+To install shell extensions, open ATOM and click ATOM (in the menubar) > "Install Shell Commands"
+
+![](http://cl.ly/image/1z1Z1t0t200i/Screen%20Shot%202014-09-06%20at%2012.36.18%20AM.png)
 
 ### [cd to](https://github.com/jbtule/cdto#cd-to) - [Download](https://github.com/jbtule/cdto/releases/latest)
 
