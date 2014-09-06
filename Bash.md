@@ -9,6 +9,12 @@ The following site serves as a good introduction to bash.
 
 * [Bash Introduction](http://mywiki.wooledge.org/BashGuide)
 
+#### Bash Profile
+
+Your __bash profile__ is a file that is run every time you open a new terminal window. It can be used to store specialized settings, shortcuts, functions for common tasks, and more.
+
+[[Learn how to create and edit your bash profile|Bash Profile]].
+
 #### Useful Commands
 
 ##### man
