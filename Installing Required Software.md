@@ -1,4 +1,4 @@
-The following pieces of software will be used in the course. This page descrFollow the directions below to install.
+The short script below will install all the necessary software required for this course.
 
 ```shell
 # Install Homebrew
