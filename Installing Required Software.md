@@ -1,4 +1,4 @@
-The short script below will install all the necessary software required for this course.
+The short script below will install all the necessary software required for this course. It relies on [[Homebrew|brew.sh]] and [[Homebrew Cask|http://caskroom.io/]]
 
 ```shell
 #!bin/bash
@@ -17,7 +17,7 @@ brew install bwa
 # wget
 brew install wget
 
-# Cask
+# Homebrew Cask
 brew install caskroom/cask/brew-cask
 
 # Atom
