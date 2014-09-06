@@ -1,4 +1,4 @@
-### [ATOM](atom.io)
+### [ATOM](atom.io) - [Download](https://atom.io/download/mac)
 
 <img src="http://cl.ly/image/431O0Q2j0t00/2014-02-28-image-4.png" width="500px" />
 
