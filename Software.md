@@ -6,7 +6,7 @@ Additionally, ATOM can be invoked from the terminal by enabling shell extensions
 
 To install shell extensions, open ATOM and click ATOM (in the menubar) > "Install Shell Commands"
 
-![](http://cl.ly/image/1z1Z1t0t200i/Screen%20Shot%202014-09-06%20at%2012.36.18%20AM.png)
+<img src="http://cl.ly/image/1z1Z1t0t200i/Screen%20Shot%202014-09-06%20at%2012.36.18%20AM.png" style="width:150px;" />
 
 ### [cd to](https://github.com/jbtule/cdto#cd-to) - [Download](https://github.com/jbtule/cdto/releases/latest)
 
