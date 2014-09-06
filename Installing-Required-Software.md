@@ -1,6 +1,6 @@
 The short script below will install all the necessary software required for this course. It relies on [[Homebrew|http://brew.sh]] and [[Homebrew Cask|http://caskroom.io/]].
 
-```shell
+```bash
 #!bin/bash
 
 # This script install the required software!
