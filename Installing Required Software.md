@@ -30,5 +30,4 @@ brew cask install qlmarkdown
 brew install R
 brew cask install rstudio --appdir=/Applications
 ```
-Homebrew cask allows you to install regular applications and libraries from the command line very easily.
 
