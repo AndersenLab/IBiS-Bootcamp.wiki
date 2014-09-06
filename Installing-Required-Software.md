@@ -1,6 +1,10 @@
 The short script below will install all the necessary software required for this course.
 
 ```shell
+#!bin/bash
+
+# This script install the required software!
+
 # Install Homebrew
 ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"
 brew tap homebrew/science
@@ -17,14 +21,14 @@ brew install wget
 brew install caskroom/cask/brew-cask
 
 # Atom
-brew cask install atom
+brew cask install atom --appdir=/Applications
 
 # ql markdown
 brew cask install qlmarkdown
 
 # R + Rstudio
 brew install R
-brew cask install rstudio
+brew cask install rstudio --appdir=/Applications
 ```
 Homebrew cask allows you to install regular applications and libraries from the command line very easily.
 
