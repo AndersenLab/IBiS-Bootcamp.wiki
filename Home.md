@@ -2,6 +2,10 @@ Welcome to the IBiS Bootcamp Wiki. This wiki features resources for conducting c
 
 ## Getting Started
 
+* [[Installing Required Software]]
+
+## Reference 
+
 ### Software 
 
 * [[Homebrew]] - Homebrew is a package manager for Mac that allows you to install biological software. 
