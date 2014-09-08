@@ -4,12 +4,14 @@ Although not the most illustrative of names, __regular expressions__ are a power
 
 For example, suppose you a text file, chomosomes.txt with the following:
 
-```chrI Gene_A
+```
+chrI Gene_A
 chrII Gene_B
 chrIII Gene_C
 chrIV Gene_D
 chrV Gene_E
-chrX Gene_F```
+chrX Gene_F
+```
 
 If you wanted to pull out only lines with chromosomes 1, 2 or 3, you could use __grep__ (a bash command) to search for the following pattern:
 
