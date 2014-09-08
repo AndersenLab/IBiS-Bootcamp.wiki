@@ -55,4 +55,4 @@ Regular expressions are implemented in a variety of commands. Check out some of 
 
 Regular expressions are implemented within the `re` module.
 
-* [[http://www.pythonforbeginners.com/regex/regular-expressions-in-python|Regular Expression in Python Guide]]
+* [[Regular Expression in Python Guide|http://www.pythonforbeginners.com/regex/regular-expressions-in-python]]
