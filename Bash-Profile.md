@@ -52,6 +52,8 @@ new_project() {
     mkdir $1/Data/Processed
     mkdir $1/Scripts
     mkdir $1/Results
+    cd $1
+    git init
 }
 ```
 
