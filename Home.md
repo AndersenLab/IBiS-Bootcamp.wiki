@@ -29,6 +29,11 @@ Many computational computing tasks can be accomplished using bash, R, and python
 * __[[R]]__ is the most commonly used statistical language in use.
 * __[[Python]]__ is a general purpose scripting language that can do almost anything.
 
+### Guides
+
+* __[[Regular Expressions]]__
+* __[[Stitching together Bash, R, and Python]]__ - Making these three work together!
+
 ### Keeping up
 
 How should one go about keeping up with the latest developments in computational biology and biology in general? In the past - you'd just look at scientific journals. You still should! But there are other ways too:
