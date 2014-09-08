@@ -29,8 +29,8 @@ chrIII Gene_C
 
 ## Regular Expression Resources
 
+* [[Regular Expressions Tutorial|http://regexone.com/]] - Learn how to use regular expression here!
 * [[Regex Pal|http://regexpal.com/]] - Test regular expressions online.
-* [[Regular Expressions Tutorial|http://regexone.com/]]
 
 ## Regular Expressions in R, Bash, and Python
 
