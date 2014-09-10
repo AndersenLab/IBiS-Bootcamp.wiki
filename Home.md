@@ -31,7 +31,7 @@ Many computational computing tasks can be accomplished using bash, R, and python
 
 ### Guides
 
-* __[[Regular Expressions]]__
+* __[[Regular Expressions]]__ - Regular expressions allow you to match specific patterns within files and perform further manipulations.
 * __[[Stitching together Bash, R, and Python]]__ - Making these three work together!
 
 ### Keeping up
