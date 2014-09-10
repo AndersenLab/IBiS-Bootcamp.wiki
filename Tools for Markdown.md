@@ -2,7 +2,7 @@ Markdown files should be saved with the extension __.md__ or __.markdown__ to be
 
 ## Atom
 
-[[Atom|Software]] features a built in markdown editor. 
+[[Atom|Software#atom---download]] features a built in markdown editor. 
 
 ![](http://jonathanmh.com/wp-content/uploads/2014/04/atom-io-markdown-preview.png)
 
