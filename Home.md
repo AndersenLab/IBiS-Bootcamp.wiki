@@ -2,7 +2,25 @@ Welcome to the IBiS Bootcamp Wiki. This wiki features resources for conducting c
 
 ## Getting Started
 
-* [[Installing Required Software]]
+Run the following script to install all the necessary software. 
+
+1. Press <kbd>Command ⌘</kbd> + <kbd>Space</kbd> to open spotlight
+2. Search for `Terminal` and open
+3. Copy paste the following:
+
+```bash
+curl -L http://git.io/vsjLC | bash
+```
+
+Upon successfully running the script you should see the following terminal output
+
+```bash
+Brews Installed Successfully? ( 12 == 12 )
+Casks Installed Successfully? ( 5 == 5 )
+R Pkg Installed Successfully? ( 12 == 12 )
+```
+
+If you do not see this output, try running curl command from above again.
 
 ## Reference 
 
