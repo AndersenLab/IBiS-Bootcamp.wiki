@@ -24,6 +24,20 @@ If you do not see this output, try running curl command from above again.
 
 ## Reference 
 
+### Cheat Sheets
+
+* [Github](https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf)
+* [ggplot2](https://www.rstudio.com/wp-content/uploads/2015/08/ggplot2-cheatsheet.pdf)
+* [dplyr](https://www.rstudio.com/wp-content/uploads/2015/02/data-wrangling-cheatsheet.pdf)
+* [Rmarkdown](https://www.rstudio.com/wp-content/uploads/2015/02/rmarkdown-cheatsheet.pdf)
+
+### Useful Links
+
+* [Unix/Command Line Tutorial](http://www.ee.surrey.ac.uk/Teaching/Unix/)
+* [Rosalind](http://www.rosalind.info) - __Excellent__ Problem-based learning. Useful for learning python and bioinformatics.
+* [Software Carpentry](https://software-carpentry.org/lessons.html) - Set of lessons for R, git, python, bash, and more.
+* [Coursera](http://www.coursera.com) - Many courses related to python, R, and bioinformatics.
+
 ### Software 
 
 * [[Homebrew]] - Homebrew is a package manager for Mac that allows you to install biological software. 
