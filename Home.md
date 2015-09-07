@@ -20,13 +20,14 @@ Casks Installed Successfully? ( 5 == 5 )
 R Pkg Installed Successfully? ( 12 == 12 )
 ```
 
-If you do not see this output, try running curl command from above again.
+If you do not see this exact output, try running curl command from above again.
 
 ## Reference 
 
 ### Cheat Sheets
 
 * [Github](https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf)
+* [Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 * [ggplot2](https://www.rstudio.com/wp-content/uploads/2015/08/ggplot2-cheatsheet.pdf)
 * [dplyr](https://www.rstudio.com/wp-content/uploads/2015/02/data-wrangling-cheatsheet.pdf)
 * [Rmarkdown](https://www.rstudio.com/wp-content/uploads/2015/02/rmarkdown-cheatsheet.pdf)
