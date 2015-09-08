@@ -6,13 +6,15 @@
 
 Install them all by copying and pasting the following into an R terminal.
 
-`install.packages("dplyr", "stringr", "ggplot2")`
+`install.packages("dplyr", "stringr", "ggplot2","tidyr")`
 
 ##### dplyr
 
 ##### stringr
 
 ##### ggplot2
+
+##### tidyr
 
 #### [Awesome-R](https://github.com/qinwf/awesome-R)
 
