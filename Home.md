@@ -3,8 +3,8 @@ Welcome to the IBiS Bootcamp Wiki. This wiki features resources for conducting c
 ## Getting Started
 
 1. [Click here to download R](https://cloud.r-project.org/bin/macosx/R-3.3.1.pkg), open the file and install.
-1. Press <kbd>Command ⌘</kbd> + <kbd>Space</kbd> to open spotlight
-1. Search for `Terminal` and open
+1. Press <kbd>Command ⌘</kbd> + <kbd>Space</kbd> to open spotlight.
+1. Search for `Terminal` and open.
 1. Copy paste the following into your terminal window and hit <kbd>enter</kbd>:
 
 ```bash
@@ -21,7 +21,7 @@ __When you see this dialogue box click "Install Go2Shell to Finder"__
 
 ![](https://github.com/AndersenLab/IBiS-Bootcamp/blob/master/resources/Screen%20Shot%202016-08-23%20at%203.11.12%20PM.png)
 
-Upon completion you should see the two lines below in your terminal.
+Upon completion, you should see the two lines below in your terminal.
 ```bash
 Casks Installed Successfully? ( 5 == 5 )
 R Pkg Installed Successfully? ( 12 == 12 )
