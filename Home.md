@@ -12,7 +12,7 @@ Run the following script to install all the necessary software.
 curl -L http://git.io/vsjLC | bash
 ```
 
-Upon successfully running the script you should see the following terminal output
+This script will install a number of useful software applications.
 
 ```bash
 Brews Installed Successfully? ( 12 == 12 )
@@ -21,6 +21,10 @@ R Pkg Installed Successfully? ( 12 == 12 )
 ```
 
 If you do not see this exact output, try running curl command from above again.
+
+## Where can I download and install Microsoft Office?
+
+- [Follow the instructions here](http://www.it.northwestern.edu/software/microsoft/office365.html).
 
 ## Reference 
 
