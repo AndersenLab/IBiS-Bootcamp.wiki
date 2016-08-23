@@ -22,7 +22,9 @@ R Pkg Installed Successfully? ( 12 == 12 )
 
 If you do not see this exact output, try running curl command from above again.
 
-## Where can I download and install Microsoft Office?
+## FAQ
+
+__Where can I download and install Microsoft Office?__
 
 - [Follow the instructions here](http://www.it.northwestern.edu/software/microsoft/office365.html).
 
