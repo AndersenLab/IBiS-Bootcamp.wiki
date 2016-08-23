@@ -1,6 +1,6 @@
 Welcome to the IBiS Bootcamp Wiki. This wiki features resources for conducting computational biological research.
 
-## Getting Started
+## Setting up your computer
 
 1. [Click here to download R](https://cloud.r-project.org/bin/macosx/R-3.3.1.pkg), open the file and install.
 1. Press <kbd>Command ⌘</kbd> + <kbd>Space</kbd> to open spotlight.
