@@ -2,17 +2,14 @@ Welcome to the IBiS Bootcamp Wiki. This wiki features resources for conducting c
 
 ## Getting Started
 
-Run the following script to install all the necessary software. 
-
+1. [Click here to download R](https://cloud.r-project.org/bin/macosx/R-3.3.1.pkg), open the file and install.
 1. Press <kbd>Command ⌘</kbd> + <kbd>Space</kbd> to open spotlight
-2. Search for `Terminal` and open
-3. Copy paste the following:
+1. Search for `Terminal` and open
+1. Copy paste the following:
 
 ```bash
 curl -L http://git.io/vsjLC | bash
 ```
-
-This script will install a number of useful software applications.
 
 ```bash
 Casks Installed Successfully? ( 5 == 5 )
@@ -26,6 +23,17 @@ If you do not see this exact output, try re-running the curl command above.
 __Where can I download and install Microsoft Office?__
 
 - [Follow the instructions here](http://www.it.northwestern.edu/software/microsoft/office365.html).
+
+__What does the script above do?__
+
+The script will install the following software:
+
+* Homebrew
+* Rstudio
+* Several R packages
+* github-desktop
+* atom text editor
+* go2shell
 
 ## Reference 
 
