@@ -15,12 +15,11 @@ curl -L http://git.io/vsjLC | bash
 This script will install a number of useful software applications.
 
 ```bash
-Brews Installed Successfully? ( 12 == 12 )
 Casks Installed Successfully? ( 5 == 5 )
 R Pkg Installed Successfully? ( 12 == 12 )
 ```
 
-If you do not see this exact output, try running curl command from above again.
+If you do not see this exact output, try re-running the curl command above.
 
 ## FAQ
 
