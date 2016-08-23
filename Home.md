@@ -17,10 +17,6 @@ xcode-select --install
 curl -L http://git.io/vsjLC | bash
 ```
 
-__When you see this dialogue box click "Install Go2Shell to Finder"__
-
-![](https://github.com/AndersenLab/IBiS-Bootcamp/blob/master/resources/Screen%20Shot%202016-08-23%20at%203.11.12%20PM.png)
-
 Upon completion, you should see the two lines below in your terminal.
 ```bash
 Casks Installed Successfully? ( 5 == 5 )
