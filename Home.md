@@ -5,11 +5,19 @@ Welcome to the IBiS Bootcamp Wiki. This wiki features resources for conducting c
 1. [Click here to download R](https://cloud.r-project.org/bin/macosx/R-3.3.1.pkg), open the file and install.
 1. Press <kbd>Command ⌘</kbd> + <kbd>Space</kbd> to open spotlight
 1. Search for `Terminal` and open
-1. Copy paste the following:
+1. Copy paste the following into your terminal window and hit <kbd>enter</kbd>:
+
+```bash
+xcode-select --install
+```
+1. Enter your password if prompted, and follow the dialogue to install command-line tools on your mac.
+1. Copy and paste the command below and hit <kbd>enter</kbd>. 
 
 ```bash
 curl -L http://git.io/vsjLC | bash
 ```
+
+
 
 ```bash
 Casks Installed Successfully? ( 5 == 5 )
